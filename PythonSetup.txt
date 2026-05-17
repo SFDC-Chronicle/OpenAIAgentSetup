@@ -1,0 +1,14 @@
+#Create a virtual environment using below command
+python -m venv .venv
+
+#To activate the virtual environment use below command
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass //Sometime running scripts is disabed hence its needed to enable it.
+
+.\.venv\Scripts\Activate.ps1
+
+#Then install OpenAI Agents
+pip install openai-agents 
+
+#if needed upgrade pip using below command
+python.exe -m pip install --upgrade pip
+
